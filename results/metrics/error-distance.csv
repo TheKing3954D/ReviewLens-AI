@@ -1,0 +1,41 @@
+model,absolute_error_stars,reviews
+Logistic Regression 10k,0,448095
+Logistic Regression 10k,1,206941
+Logistic Regression 10k,2,34096
+Logistic Regression 10k,3,11231
+Logistic Regression 10k,4,7682
+Logistic Regression 25k,0,458254
+Logistic Regression 25k,1,207380
+Logistic Regression 25k,2,29159
+Logistic Regression 25k,3,7913
+Logistic Regression 25k,4,5339
+Logistic Regression 50k,0,464100
+Logistic Regression 50k,1,207579
+Logistic Regression 50k,2,26025
+Logistic Regression 50k,3,6232
+Logistic Regression 50k,4,4109
+Logistic Regression 100k,0,468789
+Logistic Regression 100k,1,207281
+Logistic Regression 100k,2,23403
+Logistic Regression 100k,3,5200
+Logistic Regression 100k,4,3372
+Logistic Regression 200k,0,473109
+Logistic Regression 200k,1,206083
+Logistic Regression 200k,2,21600
+Logistic Regression 200k,3,4443
+Logistic Regression 200k,4,2810
+Logistic Regression 200k converged,0,472965
+Logistic Regression 200k converged,1,206053
+Logistic Regression 200k converged,2,21691
+Logistic Regression 200k converged,3,4464
+Logistic Regression 200k converged,4,2872
+DistilBERT 10k,0,473391
+DistilBERT 10k,1,209848
+DistilBERT 10k,2,18851
+DistilBERT 10k,3,3460
+DistilBERT 10k,4,2495
+DistilBERT 200k,0,510903
+DistilBERT 200k,1,182114
+DistilBERT 200k,2,11649
+DistilBERT 200k,3,1875
+DistilBERT 200k,4,1504

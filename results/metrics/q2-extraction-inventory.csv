@@ -1,0 +1,7 @@
+condition,reviews,aspects_per_review,aspects,zero_aspect_reviews,windows,split_sentences,absent,ambiguous,duplicate_prediction,malformed,generation_cap
+instruct,3000,8.453333333333333,25360,35,22752,0,321,701,552,1,10
+instruct,5000,8.452,42260,59,37755,0,472,1202,967,1,16
+instruct,10000,8.5366,85366,120,76237,1,1009,2437,1967,2,29
+spacy,3000,16.727666666666668,50183,2,22910,0,0,0,0,0,0
+spacy,5000,16.6874,83437,3,38131,0,0,0,0,0,0
+spacy,10000,16.8992,168992,5,76900,0,0,0,0,0,0

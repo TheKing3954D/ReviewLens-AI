@@ -1,0 +1,11 @@
+# RQ2 · Aspect discovery
+
+How effectively can K-Means, agglomerative clustering, DBSCAN, HDBSCAN, Gaussian mixtures, and spectral clustering group review embeddings by service issue and provide evidence about customer intent?
+
+A single review can praise food and criticise a wait. The principal unit combines an explicit aspect with its sentence context. [InstructABSA and MiniLM](../docs/references.md) supply extraction and representation. Source offsets exclude unresolvable generations. A spaCy linguistic baseline produces candidate spans under a different definition. [Counts](../results/metrics/q2-extraction-inventory.csv) measure yield. The 50-review exploratory calibration cannot validate Yelp accuracy.
+
+Nested training prefixes contain 3k, 5k and 10k reviews. Within each extraction condition the controlled comparison fixes 3,000 observations. [compare4c.py](../src/reviewlens/clustering/compare4c.py) defines grids and fitting for centroid partitions (K-Means), hierarchical variance minimisation (Ward), density clusters (DBSCAN and HDBSCAN), probabilistic mixtures (GMM) and graph partitions (spectral). Inspect coverage and noise alongside silhouette, Davies–Bouldin, Calinski–Harabasz, DBCV and adjusted Rand agreement on shared observations after business resampling.
+
+In the [controlled results](../results/metrics/clustering.csv), InstructABSA DBSCAN assigned 86.7% and HDBSCAN only 9.8%. Their assigned-only silhouettes omit noise. K-Means at k=8 assigned all observations with silhouette .0197 and median business ARI .570 across three resamples. Spectral reached .0186 with 24 groups. The simpler eight-group solution led the full-coverage comparison. [Scale diagnostics](../results/metrics/q2-scale-metrics.csv) include a .0226 contextual silhouette at the 10k prefix. Scale samples and controlled partitions have different denominators.
+
+[Theme representation](../src/reviewlens/clustering/themes4c.py) uses class-based TF-IDF and representative aspects. Aspect-only and whole-review representations probe the role of context. Labels remain provisional. Weak separation and pending human inspection limit interpretation to exploratory browsing. [Reproduce RQ2](../docs/reproducibility.md)
