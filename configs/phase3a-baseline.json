@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "ngram_range": [1, 2],
+  "token_pattern": "(?u)\\b\\w+(?:['’]\\w+)*\\b",
+  "lowercase": true,
+  "min_df": 3,
+  "max_df": 0.98,
+  "max_features": 80000,
+  "sublinear_tf": true,
+  "norm": "l2",
+  "solver": "lbfgs",
+  "C": 4.0,
+  "max_iter": 250,
+  "tol": 0.0001,
+  "validation_batch_size": 4096,
+  "smoke_rows": 2048,
+  "threads": 2,
+  "memory_limit_bytes": 5368709120,
+  "cohort_timeout_seconds": 1200,
+  "error_examples_per_category": 12
+}

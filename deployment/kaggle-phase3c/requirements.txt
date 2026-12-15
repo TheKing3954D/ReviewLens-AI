@@ -1,0 +1,7 @@
+# Keep the working Kaggle CUDA PyTorch build.
+transformers==5.24.0
+tokenizers==0.23.3
+huggingface-hub==2.4.0
+safetensors==0.8.0
+pyarrow==26.0.1
+numpy==2.5.5

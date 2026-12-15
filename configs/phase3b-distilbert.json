@@ -1,0 +1,12 @@
+{
+  "model_id": "distilbert/distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "seed": 42,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.06,
+  "clip_norm": 1.0,
+  "epochs": 2,
+  "selection_rows": 8192,
+  "mps_memory_budget_bytes": 7516192768
+}
