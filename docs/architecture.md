@@ -17,3 +17,5 @@ The [system diagram](../README.md#how-the-components-connect) shows separate res
 | Audit walkthroughs, one-off corrections, sealing scripts, logs, caches and generated package metadata | Historical or temporary material retained only in the original workspace |
 
 The [source manifest](source.sha256) protects configurations, the exact attribution module, authored inputs and Kaggle identity files. Keep hash-bound sources outside automatic formatting. Other formatted utilities may produce different source fingerprints. Never resume historical checkpoints with changed code.
+
+See the [local verification record](verification.md) for the scope of the checks.
