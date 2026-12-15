@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reviewlens"
+version = "0.1.0"
+description = "A research framework for understanding customer reviews"
+requires-python = ">=3.12,<3.13"
+
+dependencies = ["numpy>=2,<3", "scipy>=1.14,<2", "joblib>=1.4", "scikit-learn==1.9.1", "pyarrow>=26,<27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff==0.17.7"]
+app = ["streamlit==1.58.0", "altair==6.3.0", "torch>=2.7,<3", "transformers==5.24.0", "matplotlib>=3.11,<4"]
+clustering = ["spacy==3.8.11", "hdbscan==0.8.44"]
+mps = ["torch>=2.7,<3", "numpy>=2,<3"]
+eda = ["pyarrow>=26,<27", "matplotlib>=3.11,<4", "langdetect==1.0.9"]
+baseline = ["scikit-learn==1.9.1"]
+transformer = ["transformers==5.24.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"deployment/**/cell_2_interactive.py" = ["F821"] # shares the first cell's globals
+"tests/test_development.py" = ["F401", "F811"]
+"tests/test_transformer_data.py" = ["F401", "F811"]
+"src/reviewlens/clustering/compare4c.py" = ["F401"] # checkpoint source hash
+
+[tool.ruff.format]
+exclude = ["deployment/kaggle-phase3c/{kaggle_runner,rating_metrics,recovery}.py", "src/reviewlens/explain/phase5.py", "src/reviewlens/data/*.py", "src/reviewlens/clustering/{compare4c,pilot,cohort,phase4c}.py"]
