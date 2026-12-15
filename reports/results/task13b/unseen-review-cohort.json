@@ -1,0 +1,194 @@
+{
+  "provenance": "Newly authored for Task 13B before model inference. Scenario labels are design intentions, not ratings.",
+  "selection": "First fixed ID in each scenario; every predefined edit and every direction mismatch reported.",
+  "reviews": [
+    {
+      "id": "auth-01",
+      "scenario": "strong_positive",
+      "text": "The lemon gnocchi arrived steaming, the server remembered every dietary request, and the whole table wanted to come back."
+    },
+    {
+      "id": "auth-02",
+      "scenario": "strong_positive",
+      "text": "We loved the crisp mushroom tart and the cheerful staff. Dinner felt unhurried even though the dining room was full."
+    },
+    {
+      "id": "auth-03",
+      "scenario": "strong_positive",
+      "text": "Our bowls were beautifully seasoned, the iced tea came quickly, and the bill was refreshingly reasonable."
+    },
+    {
+      "id": "auth-04",
+      "scenario": "strong_positive",
+      "text": "The host found a quiet table for my grandfather, and the chef sent out an outstanding roasted squash plate."
+    },
+    {
+      "id": "auth-05",
+      "scenario": "strong_positive",
+      "text": "The fresh bread, bright salads and attentive service made our anniversary dinner feel special."
+    },
+    {
+      "id": "auth-06",
+      "scenario": "strong_negative",
+      "text": "The noodles were cold, our server ignored three requests, and the manager refused to correct the bill."
+    },
+    {
+      "id": "auth-07",
+      "scenario": "strong_negative",
+      "text": "We waited an hour for a table and another forty minutes for burnt fish. Nobody explained the delay."
+    },
+    {
+      "id": "auth-08",
+      "scenario": "strong_negative",
+      "text": "My soup was lukewarm and the table was sticky. They charged for a side that never arrived."
+    },
+    {
+      "id": "auth-09",
+      "scenario": "strong_negative",
+      "text": "The cashier mocked our questions, and the dry sandwich was nowhere near worth the price."
+    },
+    {
+      "id": "auth-10",
+      "scenario": "strong_negative",
+      "text": "There were dirty glasses on the table, the rice tasted stale, and the staff walked away from our complaint."
+    },
+    {
+      "id": "auth-11",
+      "scenario": "neutral",
+      "text": "The restaurant has six tables, a counter and a chalkboard with two lunch specials. I ordered soup and paid at the door."
+    },
+    {
+      "id": "auth-12",
+      "scenario": "neutral",
+      "text": "We sat by the window. Our order was a side of rice, grilled vegetables and two cups of tea."
+    },
+    {
+      "id": "auth-13",
+      "scenario": "neutral",
+      "text": "The lunch menu lists small and large portions. I tried the small plate and left at one."
+    },
+    {
+      "id": "auth-14",
+      "scenario": "neutral",
+      "text": "They seat people in the front room at noon and serve drinks from the counter."
+    },
+    {
+      "id": "auth-15",
+      "scenario": "neutral",
+      "text": "We ordered at a screen and collected our plates when our number appeared."
+    },
+    {
+      "id": "auth-16",
+      "scenario": "mixed",
+      "text": "The rosemary potatoes were excellent, but we waited forty minutes for water and nobody checked on us."
+    },
+    {
+      "id": "auth-17",
+      "scenario": "mixed",
+      "text": "Our server was thoughtful and quick. The burger was dry and the final bill felt high."
+    },
+    {
+      "id": "auth-18",
+      "scenario": "mixed",
+      "text": "The patio was calm and the dessert was lovely, though the main course arrived cold."
+    },
+    {
+      "id": "auth-19",
+      "scenario": "mixed",
+      "text": "The salad tasted fresh and the portions were generous. I had to ask twice to have the sticky table cleaned."
+    },
+    {
+      "id": "auth-20",
+      "scenario": "mixed",
+      "text": "The ramen broth was outstanding, but the room was deafening and the chairs were uncomfortable."
+    },
+    {
+      "id": "auth-21",
+      "scenario": "negation_contrast",
+      "text": "The stew was not good. It was not worth the price, even though the menu sounded promising."
+    },
+    {
+      "id": "auth-22",
+      "scenario": "negation_contrast",
+      "text": "I expected slow service, but we did not wait at all and the waiter was pleasantly attentive."
+    },
+    {
+      "id": "auth-23",
+      "scenario": "negation_contrast",
+      "text": "I cannot say the pizza was fresh, although the person at the counter was friendly."
+    },
+    {
+      "id": "auth-24",
+      "scenario": "negation_contrast",
+      "text": "The room was not noisy after all, but the pasta was not especially good."
+    },
+    {
+      "id": "auth-25",
+      "scenario": "negation_contrast",
+      "text": "It wasn't the cheapest option, yet I wasn't disappointed by the meal or service."
+    },
+    {
+      "id": "auth-26",
+      "scenario": "ambiguous",
+      "text": "I suppose the soup was memorable. The server said everyone orders it twice; I wasn't sure what to make of that."
+    },
+    {
+      "id": "auth-27",
+      "scenario": "ambiguous",
+      "text": "The dumplings tasted exactly as they did at my childhood cafeteria. I have complicated feelings about that."
+    },
+    {
+      "id": "auth-28",
+      "scenario": "ambiguous",
+      "text": "The menu said the kitchen was adventurous. The chef certainly took that description seriously."
+    },
+    {
+      "id": "auth-29",
+      "scenario": "ambiguous",
+      "text": "At least the tiny slice of cake gave us plenty of room for a second dinner somewhere else."
+    },
+    {
+      "id": "auth-30",
+      "scenario": "ambiguous",
+      "text": "The table next to us loved the chili. I spent most of dinner thinking about the rain."
+    }
+  ],
+  "edits": [
+    {
+      "id": "auth-01",
+      "modified": "The lemon gnocchi arrived cold, the server ignored every dietary request, and none of us wanted to return.",
+      "direction": -1,
+      "type": "positive_to_negative"
+    },
+    {
+      "id": "auth-06",
+      "modified": "The noodles were hot, our server answered every request, and the manager quickly corrected the bill.",
+      "direction": 1,
+      "type": "negative_to_positive"
+    },
+    {
+      "id": "auth-16",
+      "modified": "The rosemary potatoes were excellent, and water arrived immediately with friendly service.",
+      "direction": 1,
+      "type": "mixed_service_resolution"
+    },
+    {
+      "id": "auth-20",
+      "modified": "The ramen broth was outstanding, and the room was quiet with comfortable chairs.",
+      "direction": 1,
+      "type": "mixed_contrast_resolution"
+    },
+    {
+      "id": "auth-21",
+      "modified": "The stew was good. It was worth the price, and the menu sounded promising.",
+      "direction": 1,
+      "type": "remove_negation"
+    },
+    {
+      "id": "auth-22",
+      "modified": "I expected slow service, and we waited a long time. The waiter was not attentive.",
+      "direction": -1,
+      "type": "negation_service"
+    }
+  ]
+}
